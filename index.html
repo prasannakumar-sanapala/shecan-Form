@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+    content="width=device-width, initial-scale=1.0">
+
+    <title>modern registration form</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="left-section">
+
+            <h1>she can foundation</h1>
+
+            <p>
+<p>
+    enter your details to continue
+</p>            </p>
+
+        </div>
+
+        <div class="right-section">
+
+            <form
+            action="https://formspree.io/f/mqejgrld"
+            method="POST"
+            id="form">
+
+                <div class="input-box">
+
+                    <i class="fa-solid fa-user"></i>
+
+                    <input
+                    type="text"
+                    name="name"
+                    required>
+
+                    <label>full name</label>
+
+                </div>
+
+                <div class="input-box">
+
+                    <i class="fa-solid fa-envelope"></i>
+
+                    <input
+                    type="email"
+                    name="email"
+                    required>
+
+                    <label>email address</label>
+
+                </div>
+
+                <div class="input-box">
+
+                    <i class="fa-solid fa-phone"></i>
+
+                    <input
+                    type="tel"
+                    name="phone"
+                    required>
+
+                    <label>phone number</label>
+
+                </div>
+
+                <div class="input-box">
+
+                    <i class="fa-solid fa-message"></i>
+
+                    <textarea
+                    name="message"
+                    required></textarea>
+
+                    <label>your message</label>
+
+                </div>
+
+                <button type="submit">
+                    submit form
+                </button>
+
+                <p id="success"></p>
+
+            </form>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
